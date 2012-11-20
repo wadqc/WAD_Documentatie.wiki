@@ -1,0 +1,81 @@
+##Installatie WAD software
+
+Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
+
+0. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
+   * WAD_Interface bevat de website en de database create-scripts
+   * WAD_Service bevat de benodigde java applicaties
+
+1. Installeer [xampp](http://www.apachefriends.org/en/xampp-windows.html#641) (versie >=1.8.0) in c:\xampp  
+   Installeer apache en mysql als service, of zorg dat deze draaien voordat dcm4chee wordt gestart (vanuit de xampp control panel)  
+  N.B. apache geeft mogelijk problemen mits de volgende applicaties zijn geinstalleerd:
+  * teamviewer: poorten 80/8080 niet laten gebruiken  
+                extras > options > advanced > show advanced options > advanced network settings > "don't use incoming ports 80 and 443"
+  * vmware: service "vmware workstation server" niet automatisch laten starten  
+  
+2. xampp security console:  <http://localhost/security/xamppsecurity.php>  
+  Verander het mysql password voor gebruiker "root"
+
+3. xampp / php: uploaden van grote bestanden (analyse module executables) toestaan. Verander in c:\xampp\php\php.ini de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M".
+
+4. Installeer jdk-6u31-windows-i586.exe
+
+5. Installeer dcm4chee versie 2.17.1-mysql  (<http://www.dcm4che.org/confluence/display/ee2/Installation>)
+  - extraheer dcm4chee-2.17.1-mysql.zip naar de folder c:\WAD-software\dcm4chee-2.17.1-mysql
+  - extraheer jboss-4.2.3.GA-jdk6.zip naar de folder c:\WAD-software\jboss-4.2.3.GA
+  - _optioneel:_ extraheer dcm4chee-arr-3.0.11-mysql.zip naar de folder c:\WAD-software\dcm4chee-arr-3.0.11-mysql
+  - ga naar c:\WAD-software\dcm4chee-2.17.1-mysql\bin en voer uit:  
+       install_jboss.bat c:\WAD-software\jboss-4.2.3.GA
+       _optioneel:_ install_arr.bat c:\WAD-software\dcm4chee-arr-3.0.11-mysql
+  - zorg ervoor dat omgevingsvariabele JAVA_HOME wijst naar je jdk-installatie  
+    ("c:\Program Files\Java\jdk1.6.0_31" of "c:\Program Files (x86)\Java\jdk1.6.0_31")  
+     XP/2000		: right-click "my computer" > properties > advanced > environment variables  
+     Vista/win7	: right-click "my computer" > properties > advanced system settings > environment variables  
+    Vervolgens: System variables > New > JAVA_HOME + jdk-pad invullen
+  - maak de dcm4chee en WAD databases aan: ga naar folder c:\WAD-software\WAD_Interface\create_databases en voer de beide cmd-files uit (pas evt de paden hierin aan).  
+    Wanneer wordt geprompt voor een wachtwoord, gebruik dan het mysql root-wachtwoord uit stap 2.
+
+6. Test de installatie:
+  - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
+  - <http://localhost:8080/jmx-console>       log in met: admin/admin
+
+7. _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
+   _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
+   * xampp control panel > stop Apache   
+   * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
+    (of aanpassen in c:\xampp\apache\conf\httpd.conf)
+   * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "c:/WAD-software/WAD_Interface/website"`  
+      en `<Directory "c:/xampp/htdocs">` door `<Directory "c:/WAD-software/WAD_Interface/website">`
+   * Start de apache server opnieuw op
+  
+8. creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een
+  dicom-service op poort 11112 met AET=DCM4CHEE
+
+9. _optioneel:_  toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.
+
+In de file conf/dcm4chee-attribute-filter.xml toevoegen:
+
+    <dcm4chee-attribute-filter>  
+      [..]  
+      <series>
+        [..]  
+        <attr tag="00081090" field="seriesCustomAttribute1"/> <!-- WAD-JK 20120521 Manufacturer Model Name -->
+        <attr tag="00181000" field="seriesCustomAttribute2"/> <!-- WAD-JK 20120521 Device Serial Number -->
+        [..]
+      </series>
+      [..]
+    </dcm4chee-attribute-filter>
+
+
+10. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
+    `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
+
+
+
+
+##Development WAD software
+
+* installeer [netbeans](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=javase)
+* installeer [github for windows](http://windows.github.com)
+* kloon de github repositories (zie github handleiding) naar c:\WAD-software
+* WAD_Collector, WAD_Processor en WAD_Selector kunnen in netbeans als project worden ingeladen en worden gecompileerd naar jar-executables.
