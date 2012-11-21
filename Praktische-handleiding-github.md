@@ -68,7 +68,8 @@ de versie die op de server staat en tussen
     `=======` en `<<<<<<< Dit is een test`   
 de versie die lokaal staat met commit-omschrijving "Dit is een test".
 
-Los de verschillen op en typ dan:  
+Los de verschillen op en typ dan:
+  
     git add <filename1> <filename2> <etc>  (voor alle aangepaste files)  
     git rebase --continue  
     git push               (of "sync" binnen de github applicatie)  
@@ -78,14 +79,15 @@ Los de verschillen op en typ dan:
 In de praktijk zal je de git shell niet vaak nodig hebben. Toch kan deze wel handig zijn en is er veel meer mogelijk dan via de github applicatie. Een aantal voorbeelden volgen hieronder:
 
 Haal meest actuele versie op van de lokale repository (toegevoegde files worden niet gewist!):  
-    git checkout master
+    `git checkout master`
 	
 Haal meest actuele versie op van de remote repository (toegevoegde files worden niet gewist!):  
-    git pull
+    `git pull`
 	
 Bekijk de lokale commit-history (changelog):  
-    git log
+    `git log`
 Je krijgt dan bijv:
+
     commit e6c69df384a06ef6bf6ba12a27498887e8328dfa
     Author: Tim de Wit <t.c.dewit@amc.uva.nl>
     Date:   Sat Nov 17 16:36:50 2012 +0100
@@ -99,10 +101,10 @@ Je krijgt dan bijv:
         Initiele commit
 	
 Ga tijdelijk terug naar een oudere versie (bijv de initiele commit):  
-    git checkout 8128  (gebruik minimaal 4 karakters van de hash-key van de initiele commit)
+    `git checkout 8128`  (gebruik minimaal 4 karakters van de hash-key van de initiele commit)
 	
 Ga daarna weer terug naar de meest actuele versie met:
-    git checkout master
+    `git checkout master`
 
 
 ## github applicatie tips & tricks
