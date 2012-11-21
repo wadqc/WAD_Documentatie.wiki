@@ -21,14 +21,12 @@ Om deze te benaderen (hier staan ook de wikis en issues):
 * Installeer "github for windows" (http://windows.github.com)
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
-    voeg dan de volgende regels toe aan c:\documents and settings\username\.gitconfig
-    en probeer dan opnieuw in te loggen:
-
-    [http]  
-    proxy = http://dumbproxy.yourcompany.com:8080  
-    [https]  
-    proxy = http://dumbproxy.yourcompany.com:8080
-
+    voeg deze dan als volgt toe aan c:\documents and settings\username\.gitconfig
+    en probeer dan opnieuw in te loggen:  
+    _[http]_  
+    _proxy = http://myproxy.mycompany.nl:8080_  
+    _[https]_  
+    _proxy = http://myproxy.mycompany.nl:8080_
   - Wijzig de lokale repository folder:   
         tools > options > default storage directory = c:\WAD-software\  
     Hieronder zullen de folders WAD_Interface en WAD_Services komen te staan.
