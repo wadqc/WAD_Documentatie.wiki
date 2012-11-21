@@ -7,13 +7,14 @@ remote repository (zoals bijv github).
 Zie http://git-scm.com/book/en/Getting-Started voor meer informatie.
 
 Op github.com hebben we een aantal WAD repositories staan [dd 21-11-2012]:  
-    https://github.com/jpakuijer/WAD_Interface  
-    https://github.com/jpakuijer/WAD_Services  
-    https://github.com/jpakuijer/WAD_Documentatie
+    https://github.com/jpakuijer/WAD_Interface     (private)
+    https://github.com/jpakuijer/WAD_Services      (private)
+    https://github.com/jpakuijer/WAD_Documentatie  (public)
 
 Om deze te benaderen (hier staan ook de wikis en issues):  
  - maak een gratis github account aan (https://github.com/signup/free)  
  - regel toegang tot de WAD repositories via Joost Kuijer
+ - de repositories kunnen via de webinterface en via een git applicatie worden benaderd. Een voorbeeld van zo'n applicatie is [git](http://git-scm.com) of [github for windows](http://windows.github.com)(uitleg volgt hieronder).
   
 
 ## Initiele setup
@@ -85,7 +86,7 @@ Haal meest actuele versie op van de remote repository (toegevoegde files worden 
     `git pull`
 	
 Bekijk de lokale commit-history (changelog):  
-    `git log`
+    `git log`  
 Je krijgt dan bijv:
 
     commit e6c69df384a06ef6bf6ba12a27498887e8328dfa
