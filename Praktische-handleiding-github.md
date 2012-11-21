@@ -6,13 +6,14 @@ voeren. Tenslotte kan deze lokale repository worden gesynchroniseerd met een
 remote repository (zoals bijv github).
 Zie http://git-scm.com/book/en/Getting-Started voor meer informatie.
 
-Op github.com hebben we een aantal WAD repositories staan [dd 16-11-2012]:  
+Op github.com hebben we een aantal WAD repositories staan [dd 21-11-2012]:  
     https://github.com/jpakuijer/WAD_Interface  
     https://github.com/jpakuijer/WAD_Services  
+    https://github.com/jpakuijer/WAD_Documentatie
 
 Om deze te benaderen (hier staan ook de wikis en issues):  
  - maak een gratis github account aan (https://github.com/signup/free)  
- - regel toegang tot de WAD repositories via Joost
+ - regel toegang tot de WAD repositories via Joost Kuijer
   
 
 ## Initiele setup
@@ -20,11 +21,11 @@ Om deze te benaderen (hier staan ook de wikis en issues):
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
     voeg dan de volgende regels toe aan c:\documents and settings\username\.gitconfig
-    en probeer dan opnieuw in te loggen:
-    [http]
+    en probeer dan opnieuw in te loggen:  
+    `[http]
     proxy = http://dumbproxy.yourcompany.com:8080
     [https]
-    proxy = http://dumbproxy.yourcompany.com:8080
+    proxy = http://dumbproxy.yourcompany.com:8080`
   - Wijzig de lokale repository folder: 
         tools > options > default storage directory = c:\WAD-software\
     Hieronder zullen de folders WAD_Interface en WAD_Services komen te staan.
