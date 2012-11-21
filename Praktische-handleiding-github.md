@@ -1,4 +1,4 @@
-_Algemeen_
+## Algemeen
 Git is een versiebeheer tool waarmee lokaal een repository (verborgen .git folder)
 wordt aangemaakt in een projectfolder. In deze repository worden incrementeel de
 wijzigingen bijgehouden in de projectfolder door tussentijds een "commit" uit te
@@ -6,16 +6,16 @@ voeren. Tenslotte kan deze lokale repository worden gesynchroniseerd met een
 remote repository (zoals bijv github).
 Zie http://git-scm.com/book/en/Getting-Started voor meer informatie.
 
-Op github.com hebben we een aantal WAD repositories staan [dd 16-11-2012]:
-  https://github.com/jpakuijer/WAD_Interface
-  https://github.com/jpakuijer/WAD_Services
+Op github.com hebben we een aantal WAD repositories staan [dd 16-11-2012]:  
+    https://github.com/jpakuijer/WAD_Interface  
+    https://github.com/jpakuijer/WAD_Services  
 
-Om deze te benaderen (hier staan ook de wikis en issues):
- - maak een gratis github account aan (https://github.com/signup/free)
+Om deze te benaderen (hier staan ook de wikis en issues):  
+ - maak een gratis github account aan (https://github.com/signup/free)  
  - regel toegang tot de WAD repositories via Joost
   
 
-_Initiele setup_
+## Initiele setup
 * Installeer "github for windows" (http://windows.github.com)
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
@@ -33,7 +33,7 @@ _Initiele setup_
     deze worden naar je lokale repository gekopieerd.
 
 	
-_Werken met github_
+## Werken met github
 Voordat je begint te werken aan een project, vergeet dan niet eerst via de github
 applicatie een sync uit te voeren om de remote/local repositories gelijk te trekken!
 Het is aan te raden om direct vanuit deze projectfolders te gaan werken.
@@ -51,7 +51,7 @@ iemand in de tussentijd al een commit heeft gedaan, waardoor je eerst een merge
 moet uitvoeren tussen de gewijzigde code op github en je lokale code.
 
 
-_Mergen_
+## Mergen
 Als er een nieuwere versie op github staat dan de versie die je hebt uitgechecked en waarop je je wijzigingen hebt gebaseerd, zijn er een aantal opties:
 1) stel je lokale bestanden veilig en haal de versie van github op: bijv door de hele projectfolder te hernoemen en opnieuw te klonen of door een shell te openen (onder "tools") vanuit de github applicatie.
 Voor de shell-optie typ dan "git pull"
@@ -74,7 +74,7 @@ Los de verschillen op en typ dan:
     git push               (of "sync" binnen de github applicatie)
 
 	
-_Nuttige git console commando's_
+## Nuttige git console commando's
 In de praktijk zal je de git shell niet vaak nodig hebben. Toch kan deze wel handig zijn en is er veel meer mogelijk dan via de github applicatie. Een aantal voorbeelden volgen hieronder:
 
 Haal meest actuele versie op van de lokale repository (toegevoegde files worden niet gewist!):  
@@ -105,7 +105,7 @@ Ga daarna weer terug naar de meest actuele versie met:
     git checkout master
 
 
-_github applicatie tips & tricks_
+## github applicatie tips & tricks
 Als je een (lokale) commit wilt annuleren voordat je 'm hebt gesynchroniseerd,
 selecteer dan de meest recente commit uit de history en klik op "roll back to this commit"
 De wijzigingen in de projectfolder worden hiermee niet ongedaan gemaakt!
