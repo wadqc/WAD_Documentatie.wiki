@@ -54,19 +54,18 @@ moet uitvoeren tussen de gewijzigde code op github en je lokale code.
 
 ## Mergen
 Als er een nieuwere versie op github staat dan de versie die je hebt uitgechecked en waarop je je wijzigingen hebt gebaseerd, zijn er een aantal opties:  
-1) stel je lokale bestanden veilig en haal de versie van github op: bijv door de hele projectfolder te hernoemen en opnieuw te klonen of door een shell te openen (onder "tools") vanuit de github applicatie.
+1. stel je lokale bestanden veilig en haal de versie van github op: bijv door de hele projectfolder te hernoemen en opnieuw te klonen of door een shell te openen (onder "tools") vanuit de github applicatie.
 Voor de shell-optie typ dan "git pull"  
 Kopieer vervolgens de gewijzigde bestanden van je backup terug naar de projectfolder en doe vervolgens een nieuwe commit + sync.  
 N.B. wees erg voorzichtig met deze methode, want hiermee doe je eventuele wijzigingen van iemand anders teniet! Doe dit alleen als je eerst hebt gekeken naar de wijzigingen in de meest actuele versie op github.  
-2) [aanbevolen] Doe een commit + sync met de bestaande bestanden. Je krijgt dan de volgende foutmelding (tenzij de merge automatisch heeft plaatsgevonden):  There was a conflict while syncing. Open a shell to resolve and stage conflicts, then continue the merge with "git rebase --continue". Or click "Abort Sync" to go to back to where you were before syncing.  
+2. [aanbevolen] Doe een commit + sync met de bestaande bestanden. Je krijgt dan de volgende foutmelding (tenzij de merge automatisch heeft plaatsgevonden):  There was a conflict while syncing. Open a shell to resolve and stage conflicts, then continue the merge with "git rebase --continue". Or click "Abort Sync" to go to back to where you were before syncing.  
 De oplossing is dan:  
 - kies de optie "open shell"
 - typ hierin "git diff" ; hierdoor zie je de conflicterende bestanden met daarin de verschillen:
 
-tussen  
-    <<<<<<< HEAD en =======  
+tussen `<<<<<<< HEAD` en `=======`  
 de versie die op de server staat en tussen  
-    ======= en <<<<<<< Dit is een test  
+    `=======` en `<<<<<<< Dit is een test`   
 de versie die lokaal staat met commit-omschrijving "Dit is een test".
 
 Los de verschillen op en typ dan:  
