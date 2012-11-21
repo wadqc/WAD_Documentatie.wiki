@@ -14,7 +14,7 @@ Op github.com hebben we een aantal WAD repositories staan [dd 21-11-2012]:
 Om deze te benaderen (hier staan ook de wikis en issues):  
  - maak een gratis github account aan (https://github.com/signup/free)  
  - regel toegang tot de WAD repositories via Joost Kuijer
- - de repositories kunnen via de webinterface en via een git applicatie worden benaderd. Een voorbeeld van zo'n applicatie is [git](http://git-scm.com) of [github for windows](http://windows.github.com)(uitleg volgt hieronder).
+ - de repositories kunnen via de webinterface en via een git applicatie worden benaderd. Een voorbeeld van zo'n applicatie is [git](http://git-scm.com) of [github for windows](http://windows.github.com) (uitleg volgt hieronder).
   
 
 ## Initiele setup
@@ -22,11 +22,13 @@ Om deze te benaderen (hier staan ook de wikis en issues):
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
     voeg dan de volgende regels toe aan c:\documents and settings\username\.gitconfig
-    en probeer dan opnieuw in te loggen:  
+    en probeer dan opnieuw in te loggen:
+
     [http]  
     proxy = http://dumbproxy.yourcompany.com:8080  
     [https]  
     proxy = http://dumbproxy.yourcompany.com:8080
+
   - Wijzig de lokale repository folder:   
         tools > options > default storage directory = c:\WAD-software\  
     Hieronder zullen de folders WAD_Interface en WAD_Services komen te staan.
