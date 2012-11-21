@@ -21,7 +21,7 @@ Om deze te benaderen (hier staan ook de wikis en issues):
 * Installeer "github for windows" (http://windows.github.com)
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
-    voeg deze dan als volgt toe aan c:\documents and settings\username\.gitconfig
+    voeg deze dan als volgt toe aan "c:\documents and settings\username\.gitconfig"
     en probeer dan opnieuw in te loggen:  
     _[http]_  
     _proxy = http://myproxy.mycompany.nl:8080_  
@@ -62,13 +62,8 @@ N.B. wees erg voorzichtig met deze methode, want hiermee doe je eventuele wijzig
 2. [aanbevolen] Doe een commit + sync met de bestaande bestanden. Je krijgt dan de volgende foutmelding (tenzij de merge automatisch heeft plaatsgevonden):  There was a conflict while syncing. Open a shell to resolve and stage conflicts, then continue the merge with "git rebase --continue". Or click "Abort Sync" to go to back to where you were before syncing.  
 De oplossing is dan:  
 - kies de optie "open shell"
-- typ hierin "git diff" ; hierdoor zie je de conflicterende bestanden met daarin de verschillen:
-
-tussen `<<<<<<< HEAD` en `=======`  
-de versie die op de server staat en tussen  
-    `=======` en `<<<<<<< Dit is een test`   
-de versie die lokaal staat met commit-omschrijving "Dit is een test".
-
+- typ hierin "git diff" ; hierdoor zie je de conflicterende bestanden met daarin de verschillen:  
+tussen `<<<<<<< HEAD` en `=======` de versie die op de server staat en tussen `=======` en `<<<<<<< Dit is een test` de versie die lokaal staat met commit-omschrijving "Dit is een test".  
 Los de verschillen op en typ dan:
   
     git add <filename1> <filename2> <etc>  (voor alle aangepaste files)  
@@ -104,7 +99,7 @@ Je krijgt dan bijv:
 Ga tijdelijk terug naar een oudere versie (bijv de initiele commit):  
     `git checkout 8128`  (gebruik minimaal 4 karakters van de hash-key van de initiele commit)
 	
-Ga daarna weer terug naar de meest actuele versie met:
+Ga daarna weer terug naar de meest actuele versie met:  
     `git checkout master`
 
 
