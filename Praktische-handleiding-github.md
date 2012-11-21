@@ -66,9 +66,9 @@ De oplossing is dan:
 tussen `<<<<<<< HEAD` en `=======` de versie die op de server staat en tussen `=======` en `<<<<<<< Dit is een test` de versie die lokaal staat met commit-omschrijving "Dit is een test".  
 Los de verschillen op en typ dan:
   
-    git add <filename1> <filename2> <etc>  (voor alle aangepaste files)  
-    git rebase --continue  
-    git push               (of "sync" binnen de github applicatie)  
+    `git add <filename1> <filename2> <etc>`  (voor alle aangepaste files)  
+    `git rebase --continue`  
+    `git push`               (of "sync" binnen de github applicatie)  
 
 	
 ## Nuttige git console commando's
