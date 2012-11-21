@@ -105,5 +105,5 @@ Ga daarna weer terug naar de meest actuele versie met:
 
 ## github applicatie tips & tricks
 Als je een (lokale) commit wilt annuleren voordat je 'm hebt gesynchroniseerd,
-selecteer dan de meest recente commit uit de history en klik op "roll back to this commit"
+selecteer dan de meest recente commit uit de history en klik op "roll back to this commit". 
 De wijzigingen in de projectfolder worden hiermee niet ongedaan gemaakt!
