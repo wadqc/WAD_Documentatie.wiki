@@ -77,5 +77,5 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 
 * installeer [netbeans](http://netbeans.org/downloads/start.html?platform=windows&lang=en&option=javase)
 * installeer [github for windows](http://windows.github.com)
-* kloon de github repositories (zie github handleiding) naar c:\WAD-software
+* kloon de github repositories (zie [github handleiding](https://github.com/jpakuijer/WAD_Documentatie/wiki/Praktische-handleiding-github)) naar c:\WAD-software
 * WAD_Collector, WAD_Processor en WAD_Selector kunnen in netbeans als project worden ingeladen en worden gecompileerd naar jar-executables.
