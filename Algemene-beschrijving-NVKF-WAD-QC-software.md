@@ -1,6 +1,6 @@
 # Algemene beschrijving NVKF WAD QC software
 
-Vanuit de Nederlandse Vereniging voor Klinische Fysica (NVKF) [NVKF website](http://www.nvkf.nl/) is de Werkgroep Apparatuur in de Diagnostiek (WAD) opgestart. Deze werkgroep heeft als doel om te documenteren hoe je precies een meting kunt uitvoeren, en waarom je dit zou doen. Dit is beschreven in de WAD protocollen. WAD/Software heeft als doel om een raamwerk te bouwen om de automatisering van reguliere kwaliteitscontroles te faciliteren.
+Vanuit de Nederlandse Vereniging voor Klinische Fysica [(NVKF)](http://www.nvkf.nl/) is de Werkgroep Apparatuur in de Diagnostiek (WAD) opgestart. Deze werkgroep heeft als doel om te documenteren hoe je precies een meting kunt uitvoeren, en waarom je dit zou doen. Dit is beschreven in de WAD protocollen. WAD/Software heeft als doel om een raamwerk te bouwen om de automatisering van reguliere kwaliteitscontroles te faciliteren.
 
 De WAD QC software is ontworpen op basis van de volgende functionele eisen:
 * invoer van (beeld) informatie in DICOM format (bijv. via een DICOM transfer)
