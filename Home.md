@@ -1,5 +1,9 @@
-Welcome to the WAD_Documentatie wiki!
+WAD/Software Documentatie
 
-# Overzicht
+## Algemeen
+1. [Algemene beschrijving NVKF WAD QC software](https://github.com/jpakuijer/WAD_Documentatie/wiki/Algemene-beschrijving-NVKF-WAD-QC-software)
 1. [Installatie WAD software pakket](https://github.com/jpakuijer/WAD_Documentatie/wiki/Installatie-WAD-software-pakket)
-2. [Praktische github handleiding](https://github.com/jpakuijer/WAD_Documentatie/wiki/Praktische-handleiding-github)
+
+## Voor ontwikkelaars van analyse modules
+1. [Specificaties analyse module](https://github.com/jpakuijer/WAD_Documentatie/wiki/Specificaties-analysemodule)
+1. [Praktische github handleiding](https://github.com/jpakuijer/WAD_Documentatie/wiki/Praktische-handleiding-github)
