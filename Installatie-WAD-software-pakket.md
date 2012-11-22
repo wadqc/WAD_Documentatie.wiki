@@ -2,7 +2,7 @@
 
 Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
 
-0. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
+1. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
    * WAD_Interface bevat de website en de database create-scripts
    * WAD_Service bevat de benodigde java applicaties
 
@@ -13,14 +13,14 @@ Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
                 extras > options > advanced > show advanced options > advanced network settings > "don't use incoming ports 80 and 443"
   * vmware: service "vmware workstation server" niet automatisch laten starten  
   
-2. xampp security console:  <http://localhost/security/xamppsecurity.php>  
+1. xampp security console:  <http://localhost/security/xamppsecurity.php>  
   Verander het mysql password voor gebruiker "root"
 
-3. xampp / php: uploaden van grote bestanden (analyse module executables) toestaan. Verander in c:\xampp\php\php.ini de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M".
+1. xampp / php: uploaden van grote bestanden (analyse module executables) toestaan. Verander in c:\xampp\php\php.ini de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M".
 
-4. Installeer jdk-6u31-windows-i586.exe
+1. Installeer jdk-6u31-windows-i586.exe
 
-5. Installeer dcm4chee versie 2.17.1-mysql  (<http://www.dcm4che.org/confluence/display/ee2/Installation>)
+1. Installeer dcm4chee versie 2.17.1-mysql  (<http://www.dcm4che.org/confluence/display/ee2/Installation>)
   - extraheer dcm4chee-2.17.1-mysql.zip naar de folder c:\WAD-software\dcm4chee-2.17.1-mysql
   - extraheer jboss-4.2.3.GA-jdk6.zip naar de folder c:\WAD-software\jboss-4.2.3.GA
   - _optioneel:_ extraheer dcm4chee-arr-3.0.11-mysql.zip naar de folder c:\WAD-software\dcm4chee-arr-3.0.11-mysql
@@ -33,13 +33,13 @@ Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
      Vista/win7	: right-click "my computer" > properties > advanced system settings > environment variables  
     Vervolgens: System variables > New > JAVA_HOME + jdk-pad invullen
   - maak de dcm4chee en WAD databases aan: ga naar folder c:\WAD-software\WAD_Interface\create_databases en voer de beide cmd-files uit (pas evt de paden hierin aan).  
-    Wanneer wordt geprompt voor een wachtwoord, gebruik dan het mysql root-wachtwoord uit stap 2.
+    Wanneer wordt geprompt voor een wachtwoord, gebruik dan het mysql root-wachtwoord.
 
-6. Test de installatie:
+1. Test de installatie:
   - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
   - <http://localhost:8080/jmx-console>       log in met: admin/admin
 
-7. _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
+1. _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
    _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
    * xampp control panel > stop Apache   
    * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
@@ -48,10 +48,10 @@ Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
       en `<Directory "c:/xampp/htdocs">` door `<Directory "c:/WAD-software/WAD_Interface/website">`
    * Start de apache server opnieuw op
   
-8. creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een
+1. creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een
   dicom-service op poort 11112 met AET=DCM4CHEE
 
-9. _optioneel:_  toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.
+1. _optioneel:_  toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.
 
 In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 
@@ -67,7 +67,7 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
     </dcm4chee-attribute-filter>
 
 
-10. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
+1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
 
 
