@@ -6,4 +6,5 @@
 
 ### Voor ontwikkelaars van analyse modules
 1. [Specificaties analyse module](https://github.com/jpakuijer/WAD_Documentatie/wiki/Specificaties-analysemodule)
+1. [Analyse modules met user interface](https://github.com/jpakuijer/WAD_Documentatie/wiki/Analyse-modules-met-user-interface)
 1. [Praktische github handleiding](https://github.com/jpakuijer/WAD_Documentatie/wiki/Praktische-handleiding-github)
