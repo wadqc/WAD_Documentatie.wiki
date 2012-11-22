@@ -8,10 +8,19 @@ De WAD_Processor start de module met als enige argument de filenaam van de XML i
 De analyse module krijgt een XML file aangeboden waarin de DICOM files vermeld zijn. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een series, of een instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
 
 TODO: toelichting schrijven voor velden:
+```XML
 <version>
+
 <analysemodule_cfg>
+
 <analysemodule_output>
+
 <analyselevel>
+
+<instance>
+  <number>
+  <filename>
+```
 
 Voorbeeld van een analyse module input file:
 
