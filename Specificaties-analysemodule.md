@@ -9,15 +9,17 @@ De analyse module krijgt bestand in XML formaat aangeboden, met daarin referenti
 
 Toelichting voor enkele velden die niet direct aan de DICOM files gerelateerd zijn:
 
-`<version>` versie codering van de analyse input file.
+* Alle velden worden binnen een `<WAD>` veld aangeboden.
 
-`<analysemodule_cfg>` configuratie file van de analysemodule. De module bouwer legt het format van de configuratie file vast.
+* `<version>` versie codering van de analyse input file.
 
-`<analysemodule_output>` output file waar de module de resultaten van de analyse naartoe moet schrijven. Het format van deze file is later op deze pagina gedefinieerd.
+* `<analysemodule_cfg>` configuratie file van de analysemodule. De module bouwer legt het format van de configuratie file vast.
 
-`<analyselevel>` deze waarde is door de gebruiker in de selector gekozen, en geeft aan of de analyse module per studie, serie of instance wordt aangeroepen.
+* `<analysemodule_output>` output file waar de module de resultaten van de analyse naartoe moet schrijven. Het format van deze file is later op deze pagina gedefinieerd.
 
-De overige, DICOM gerelateerde velden spreken voor zich.
+* `<analyselevel>` deze waarde is door de gebruiker in de selector gekozen, en geeft aan of de analyse module per studie, serie of instance wordt aangeroepen.
+
+* de overige, DICOM gerelateerde velden spreken voor zich.
 
 Voorbeeld van een analyse module input file, met analyselevel "study":
 
