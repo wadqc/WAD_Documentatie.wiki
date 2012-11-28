@@ -5,7 +5,7 @@ De WAD_Processor start de module met als enige argument de filenaam van de XML i
 `jouwAnalyseModuleNaam.exe C:\WAD-software\XML\analysemodule_input\20121113165017889.xml`
 
 ## Analyse input file
-De analyse module krijgt een XML file aangeboden met daarin referenties naar de DICOM files met QC scans/data/opnames. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een DICOM series, of een DICOM instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
+De analyse module krijgt bestand in XML formaat aangeboden, met daarin referenties naar de DICOM files met QC scans/data/opnames. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een DICOM series, of een DICOM instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
 
 Toelichting voor enkele velden die niet direct aan de DICOM files gerelateerd zijn:
 
@@ -79,7 +79,8 @@ Specificaties:
 * File naam en pad zijn in de analyse input file gegeven bij het veld `<analysemodule_output>`. 
 * De output file heeft de naam result.xml.
 * result.xml wordt door de WAD-Processor aangemaakt en is bij aanroep van de analyse module leeg.
-* Voor iedere aanroep wordt een nieuwe map aangemaakt met dus alleen die lege file result.xml. In deze map kan de analyse module ook eventuele file_objecten plaatsen. 
+* Voor iedere aanroep wordt een nieuwe map aangemaakt met dus alleen die lege file result.xml. In deze map kan de analyse module ook eventuele file_objecten plaatsen.
+* Resultaten worden binnen een `<WAD>` veld geplaatst.
 * Per `<results>` item zijn de volgende velden **verplicht**:
   * `<volgnummer>` het volgnummer bepaald de volgorde waarin de resultaten gerapporteerd worden in de Viewer. Volgnummers zijn uniek binnen de output file, starten bij 1 vormen een zonder onderbreking oplopende rij gehele getallen.
   * `<type>` mogelijke waarden zijn char, float, object of bool.
