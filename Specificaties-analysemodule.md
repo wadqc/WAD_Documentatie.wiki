@@ -67,4 +67,61 @@ Voorbeeld van een analyse module input file, met analyselevel "study":
 ```
 
 ### Analyse output file
-Dit betreft dus de file die in de analyse input file gegeven is bij het veld `<analysemodule_output>`. Het 
+Dit betreft dus de file die in de analyse input file gegeven is bij het veld `<analysemodule_output>`. Het format van deze file is XML en ondersteunt een beperkt aantal data types:
+* float
+* boolean
+* char
+* file_object
+
+Het type file_object geeft de mogelijkheid om bijvoorbeeld afbeeldingen, PDF documenten, aanvullende tekstdocumenten/logfiles etc aan te bieden. Deze bestanden moeten in dezelfde map als de outputfile zelf geplaatst worden.
+
+Specificaties:
+* De output file heeft de naam result.xml.
+* result.xml wordt door de WAD-Processor aangemaakt en is bij aanroep van de analyse module leeg.
+* Voor iedere aanroep wordt een nieuwe map aangemaakt met dus alleen die lege file result.xml. In deze map kan de analyse module ook eventuele file_objecten plaatsen. 
+* Per `<results>` item zijn de volgende velden verplicht:
+** `<volgnummer>` het volgnummer bepaald de volgorde waarin de resultaten gerapporteerd worden in de Viewer. Volgnummers zijn uniek binnen de output file, starten bij 1 vormen een zonder onderbreking oplopende rij gehele getallen.
+** `<type>` mogelijke waarden zijn char, float, object of bool.
+** `<niveau>` mogelijke waarden zijn 1 of 2. Gebruik niveau 1 voor resultaten die in de primaire resultaten tabel gerapporteerd moeten worden, of niveau 2 voor resultaten in de secundaire tabel. Deze secundaire tabel kan gebruikt worden om wat informatie te geven om afwijkende resultaten te interpreteren (is de meting wel goed gedaan, is de analyse wel betrouwbaar, etc), en voor evt debuggen (waarom zie ik geen resultaat voor de SNR meting?).
+** `<waarde>` 
+* Per item zijn de volgende velden optioneel
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<WAD>
+   <results>
+      <volgnummer>1</volgnummer>
+      <type>char</type>
+      <niveau>2</niveau>
+      <waarde>GE</waarde>
+      <omschrijving>Configuratie naam</omschrijving>
+   </results>
+   <results>
+      <volgnummer>2</volgnummer>
+      <type>float</type>
+      <niveau>1</niveau>
+      <waarde>147.558236355559</waarde>
+      <grootheid>Lengte</grootheid>
+      <eenheid>mm</eenheid>
+      <omschrijving>Geometrie Z</omschrijving>
+      <grens_acceptabel_onder>147</grens_acceptabel_onder>
+      <grens_acceptabel_boven>148</grens_acceptabel_boven>
+      <grens_kritisch_onder>146.5</grens_kritisch_onder>
+      <grens_kritisch_boven>148.5</grens_kritisch_boven>
+   </results>
+   <results>
+      <volgnummer>3</volgnummer>
+      <type>object</type>
+      <niveau>2</niveau>
+      <object_naam_pad>C:\WAD-software\XML\analysemodule_output\WAd MR\20121119165918957\20121119_165929_geomZ_fitted.jpg</object_naam_pad>
+      <omschrijving>Geometrie Z: randdetectie</omschrijving>
+   </results>
+   <results>
+      <volgnummer>4</volgnummer>
+      <type>bool</type>
+      <niveau>1</niveau>
+      <waarde>1</waarde>
+      <omschrijving>SNR check</omschrijving>
+   </results>
+</WAD>
+```
