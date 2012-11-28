@@ -7,11 +7,12 @@ remote repository (zoals bijv github).
 Zie http://git-scm.com/book/en/Getting-Started voor meer informatie.
 
 Op github.com hebben we een aantal WAD repositories staan [dd 21-11-2012]:  
-    https://github.com/jpakuijer/WAD_Interface     (private)
-    https://github.com/jpakuijer/WAD_Services      (private)
-    https://github.com/jpakuijer/WAD_Documentatie  (public)
+* https://github.com/jpakuijer/WAD_Interface     (private)
+* https://github.com/jpakuijer/WAD_Services      (private)
+* https://github.com/jpakuijer/WAD_Documentatie  (public)
 
-Om deze te benaderen (hier staan ook de wikis en issues):  
+De public repository is te benaderen zonder github account.
+Om de private repositories te benaderen (hier staan ook de wikis en issues):  
  - maak een gratis github account aan (https://github.com/signup/free)  
  - regel toegang tot de WAD repositories via Joost Kuijer
  - de repositories kunnen via de webinterface en via een git applicatie worden benaderd. Een voorbeeld van zo'n applicatie is [git](http://git-scm.com) of [github for windows](http://windows.github.com) (uitleg volgt hieronder).
@@ -55,11 +56,7 @@ moet uitvoeren tussen de gewijzigde code op github en je lokale code.
 
 ## Mergen
 Als er een nieuwere versie op github staat dan de versie die je hebt uitgechecked en waarop je je wijzigingen hebt gebaseerd, zijn er een aantal opties:  
-1. stel je lokale bestanden veilig en haal de versie van github op: bijv door de hele projectfolder te hernoemen en opnieuw te klonen of door een shell te openen (onder "tools") vanuit de github applicatie.
-Voor de shell-optie typ dan "git pull"  
-Kopieer vervolgens de gewijzigde bestanden van je backup terug naar de projectfolder en doe vervolgens een nieuwe commit + sync.  
-N.B. wees erg voorzichtig met deze methode, want hiermee doe je eventuele wijzigingen van iemand anders teniet! Doe dit alleen als je eerst hebt gekeken naar de wijzigingen in de meest actuele versie op github.  
-2. [aanbevolen] Doe een commit + sync met de bestaande bestanden. Je krijgt dan de volgende foutmelding (tenzij de merge automatisch heeft plaatsgevonden):  There was a conflict while syncing. Open a shell to resolve and stage conflicts, then continue the merge with "git rebase --continue". Or click "Abort Sync" to go to back to where you were before syncing.  
+1. [**aanbevolen**] Doe een commit + sync met de bestaande bestanden. Je krijgt dan de volgende foutmelding (tenzij de merge automatisch heeft plaatsgevonden):  There was a conflict while syncing. Open a shell to resolve and stage conflicts, then continue the merge with "git rebase --continue". Or click "Abort Sync" to go to back to where you were before syncing.  
 De oplossing is dan:  
 - kies de optie "open shell"
 - typ hierin "git diff" ; hierdoor zie je de conflicterende bestanden met daarin de verschillen:  
@@ -70,7 +67,11 @@ Los de verschillen op en typ dan:
     `git rebase --continue`  
     `git push`               (of "sync" binnen de github applicatie)  
 
-	
+1. stel je lokale bestanden veilig en haal de versie van github op: bijv door de hele projectfolder te hernoemen en opnieuw te klonen of door een shell te openen (onder "tools") vanuit de github applicatie.
+Voor de shell-optie typ dan "git pull"  
+Kopieer vervolgens de gewijzigde bestanden van je backup terug naar de projectfolder en doe vervolgens een nieuwe commit + sync.  
+N.B. wees erg voorzichtig met deze methode, want hiermee doe je eventuele wijzigingen van iemand anders teniet! Doe dit alleen als je eerst hebt gekeken naar de wijzigingen in de meest actuele versie op github.  
+
 ## Nuttige git console commando's
 In de praktijk zal je de git shell niet vaak nodig hebben. Toch kan deze wel handig zijn en is er veel meer mogelijk dan via de github applicatie. Een aantal voorbeelden volgen hieronder:
 
