@@ -2,27 +2,24 @@ De WAD Services
 
 ### Aanroep van de analyse module
 De WAD_Processor start de module met als enige argument de filenaam van de XML input file. Dus bijvoorbeeld:
-`jouwanalysemodulenaam.exe 20121113165017889.xml`
+`jouwAnalyseModuleNaam.exe C:\WAD-software\XML\analysemodule_input\20121113165017889.xml`
 
 ### Analyse input file
-De analyse module krijgt een XML file aangeboden waarin de DICOM files vermeld zijn. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een series, of een instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
+De analyse module krijgt een XML file aangeboden met daarin referenties naar de DICOM files met QC scans/data/opnames. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een DICOM series, of een DICOM instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
 
-TODO: toelichting schrijven voor velden:
-```XML
-<version>
+Toelichting voor enkele velden die niet direct aan de DICOM files gerelateerd zijn:
 
-<analysemodule_cfg>
+`<version>` versie codering van de analyse input file.
 
-<analysemodule_output>
+`<analysemodule_cfg>` configuratie file van de analysemodule. De module bouwer legt het format van de configuratie file vast.
 
-<analyselevel>
+`<analysemodule_output>` output file waar de module de resultaten van de analyse naartoe moet schrijven. Het format van deze file is later op deze pagina gedefinieerd.
 
-<instance>
-  <number>
-  <filename>
-```
+`<analyselevel>` deze waarde is door de gebruiker in de selector gekozen, en geeft aan of de analyse module per studie, serie of instance wordt aangeroepen.
 
-Voorbeeld van een analyse module input file:
+De overige, DICOM gerelateerde velden spreken voor zich.
+
+Voorbeeld van een analyse module input file, met analyselevel "study":
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -70,3 +67,4 @@ Voorbeeld van een analyse module input file:
 ```
 
 ### Analyse output file
+Dit betreft dus de file die in de analyse input file gegeven is bij het veld `<analysemodule_output>`. Het 
