@@ -1,10 +1,10 @@
-De WAD Services 
+Wanneer een DICOM beeld/serie/studie aan de geconfigureerde selectieregels voldoet, roept de WAD_Processor een analyse module (executable) aan. De format van aanroep van de executable, de gegevens die de analyse module nodig heeft voor het uitvoeren van de analyse, en de terugkoppeling van de resultaten naar de WAD database worden op deze pagina gedefinieerd.
 
-### Aanroep van de analyse module
+## Aanroep van de analyse module
 De WAD_Processor start de module met als enige argument de filenaam van de XML input file. Dus bijvoorbeeld:
 `jouwAnalyseModuleNaam.exe C:\WAD-software\XML\analysemodule_input\20121113165017889.xml`
 
-### Analyse input file
+## Analyse input file
 De analyse module krijgt een XML file aangeboden met daarin referenties naar de DICOM files met QC scans/data/opnames. Afhankelijk van de selectieregels (de parameter "analyselevel") kan dit een complete DICOM study zijn, of een DICOM series, of een DICOM instance. De standaard DICOM hierarchie wordt aangehouden, dwz patient - study - serie - instance. Verder worden er enkele gegevens uit de WAD (IQC) database beschikbaar gesteld. Deze zijn in feite gekopieerd uit de DCM4CHEE database.
 
 Toelichting voor enkele velden die niet direct aan de DICOM files gerelateerd zijn:
@@ -66,8 +66,8 @@ Voorbeeld van een analyse module input file, met analyselevel "study":
 </WAD>
 ```
 
-### Analyse output file
-Dit betreft dus de file die in de analyse input file gegeven is bij het veld `<analysemodule_output>`. Het format van deze file is XML en ondersteunt een beperkt aantal data types:
+## Analyse output file
+Het format van deze file is XML en ondersteunt een beperkt aantal data types:
 * float
 * boolean
 * char
@@ -76,6 +76,7 @@ Dit betreft dus de file die in de analyse input file gegeven is bij het veld `<a
 Het type file_object geeft de mogelijkheid om bijvoorbeeld afbeeldingen, PDF documenten, aanvullende tekstdocumenten/logfiles etc aan te bieden. Deze bestanden moeten in dezelfde map als de outputfile zelf geplaatst worden.
 
 Specificaties:
+* File naam en pad zijn in de analyse input file gegeven bij het veld `<analysemodule_output>`. 
 * De output file heeft de naam result.xml.
 * result.xml wordt door de WAD-Processor aangemaakt en is bij aanroep van de analyse module leeg.
 * Voor iedere aanroep wordt een nieuwe map aangemaakt met dus alleen die lege file result.xml. In deze map kan de analyse module ook eventuele file_objecten plaatsen. 
@@ -83,13 +84,16 @@ Specificaties:
   * `<volgnummer>` het volgnummer bepaald de volgorde waarin de resultaten gerapporteerd worden in de Viewer. Volgnummers zijn uniek binnen de output file, starten bij 1 vormen een zonder onderbreking oplopende rij gehele getallen.
   * `<type>` mogelijke waarden zijn char, float, object of bool.
   * `<niveau>` mogelijke waarden zijn 1 of 2. Gebruik niveau 1 voor resultaten die in de primaire resultaten tabel gerapporteerd moeten worden, of niveau 2 voor resultaten in de secundaire tabel. Deze secundaire tabel kan gebruikt worden om wat informatie te geven om afwijkende resultaten te interpreteren (is de meting wel goed gedaan, is de analyse wel betrouwbaar, etc), en voor evt debuggen (waarom zie ik geen resultaat voor de SNR meting?).
-  * `<waarde>` 
+  * type float, char of bool: `<waarde>` dit is de gemeten waarde, of tekst.
+  * type object: `<object_naam_pad>`
 * Per item zijn de volgende velden **optioneel**:
   * `<grootheid>`
   * `<eenheid>`
   * `<omschrijving>`
   * Actielimieten (alleen bij type float), deze waardes worden gebruikt om in de viewer dmv kleuren direct zichtbaar te maken of de gemeten waarde goed, acceptabel, of kritisch is. De velden zijn: `<grens_acceptabel_onder>` `<grens_acceptabel_boven>` `<grens_kritisch_onder>` `<grens_kritisch_boven>`
 
+
+Een voorbeeld XML output file:
 ```XML
 <?xml version="1.0" encoding="utf-8"?>
 <WAD>
