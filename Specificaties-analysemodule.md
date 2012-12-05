@@ -79,7 +79,7 @@ Specificaties:
 * Voor iedere aanroep wordt een nieuwe map aangemaakt met dus alleen die lege file result.xml. In deze map kan de analyse module ook eventuele file_objecten plaatsen.
 * Resultaten worden binnen een `<WAD>` veld geplaatst.
 * Per `<results>` item zijn de volgende velden **verplicht**:
-  * `<volgnummer>` het volgnummer bepaald de volgorde waarin de resultaten gerapporteerd worden in de Viewer. Volgnummers zijn uniek binnen de output file, starten bij 1 vormen een zonder onderbreking oplopende rij gehele getallen.
+  * `<volgnummer>` het volgnummer bepaalt de volgorde waarin de resultaten gerapporteerd worden in de Viewer. Volgnummers zijn uniek binnen de output file, starten bij 1 vormen een zonder onderbreking oplopende rij gehele getallen.
   * `<type>` mogelijke waarden zijn char, float, object of bool.
   * `<niveau>` mogelijke waarden zijn 1 of 2. Gebruik niveau 1 voor resultaten die in de primaire resultaten tabel gerapporteerd moeten worden, of niveau 2 voor resultaten in de secundaire tabel. Deze secundaire tabel kan gebruikt worden om wat informatie te geven om afwijkende resultaten te interpreteren (is de meting wel goed gedaan, is de analyse wel betrouwbaar, etc), en voor evt debuggen (waarom zie ik geen resultaat voor de SNR meting?).
   * type float, char of bool: `<waarde>` dit is de gemeten waarde, of tekst.
