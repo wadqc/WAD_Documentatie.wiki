@@ -73,6 +73,7 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 ##Installatie en configuratie WAD services en interface
 **TODO:** deze beschrijving compleet maken!!
 * Download de WAD software (nog te bepalen locatie)
+* Pak de zip file uit in C:\
 * _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
    _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
    * xampp control panel > stop Apache   
