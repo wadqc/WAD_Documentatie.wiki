@@ -8,7 +8,7 @@ Het WAD software pakket maakt gebruik van enkele open source software pakketten:
 * XAMPP (distributie van o.a. Apache en MySQL)
 
 ##Stappenplan
-Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
+Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 
 1. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
    * WAD_Interface bevat de website en de database create-scripts
@@ -47,15 +47,6 @@ Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
   - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
   - <http://localhost:8080/jmx-console>       log in met: admin/admin
 
-1. _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
-   _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
-   * xampp control panel > stop Apache   
-   * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
-    (of aanpassen in c:\xampp\apache\conf\httpd.conf)
-   * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "c:/WAD-software/WAD_Interface/website"`  
-      en `<Directory "c:/xampp/htdocs">` door `<Directory "c:/WAD-software/WAD_Interface/website">`
-   * Start de apache server opnieuw op
-  
 1. creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een
   dicom-service op poort 11112 met AET=DCM4CHEE
 
@@ -79,7 +70,25 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
 
 
+##Installatie en configuratie WAD services en interface
+**TODO:** deze beschrijving compleet maken!!
+* Download de WAD software (nog te bepalen locatie)
+* _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
+   _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
+   * xampp control panel > stop Apache   
+   * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
+    (of aanpassen in c:\xampp\apache\conf\httpd.conf)
+   * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "c:/WAD-software/WAD_Interface/website"`  
+      en `<Directory "c:/xampp/htdocs">` door `<Directory "c:/WAD-software/WAD_Interface/website">`
+   * Start de apache server opnieuw op
 
+* **TODO:** beschrijving configuratie WAD
+
+##Testen WAD services en interface
+**TODO:** testcase met beelden + selector + analysemodule beschrijven
+
+##Installeren van de WAD services als Windows systeem service
+**TODO:** beschrijving services install scripts
 
 ##Development WAD software
 
