@@ -1,4 +1,6 @@
 ##Overzicht
+Onderstaande beschrijving geldt voor Windows XP of Windows Server 2003.
+
 Het WAD software pakket maakt gebruik van enkele open source software pakketten:
 * Java development kit
 * DCM4CHEE
