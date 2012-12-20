@@ -1,5 +1,11 @@
-##Installatie WAD software
+##Overzicht
+Het WAD software pakket maakt gebruik van enkele open source software pakketten:
+* Java development kit
+* DCM4CHEE
+* JBOSS (vereist voor DCM4CHEE)
+* XAMPP (distributie van o.a. Apache en MySQL)
 
+##Stappenplan
 Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
 
 1. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
@@ -12,7 +18,7 @@ Hieronder volgt een stappenplan voor de installatie van het WAD software pakket.
   * teamviewer: poorten 80/8080 niet laten gebruiken  
                 extras > options > advanced > show advanced options > advanced network settings > "don't use incoming ports 80 and 443"
   * vmware: service "vmware workstation server" niet automatisch laten starten  
-  
+
 1. xampp security console:  <http://localhost/security/xamppsecurity.php>  
   Verander het mysql password voor gebruiker "root"
 
