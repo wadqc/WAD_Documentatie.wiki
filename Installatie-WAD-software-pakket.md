@@ -67,11 +67,10 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
       [..]
     </dcm4chee-attribute-filter>
 
-
 1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
 
-1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":
+1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":  
     `install_service.bat server`
 
 ##Installatie en configuratie WAD services en interface
