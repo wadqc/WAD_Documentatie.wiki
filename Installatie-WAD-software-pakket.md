@@ -43,6 +43,8 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
   - maak de dcm4chee en WAD databases aan: ga naar folder c:\WAD-software\WAD_Interface\create_databases en voer de beide cmd-files uit (pas evt de paden hierin aan).  
     Wanneer wordt geprompt voor een wachtwoord, gebruik dan het mysql root-wachtwoord.
 
+1. Start dcm4chee dmv het script: dcm4chee-2.17.1-mysql\bin\run.bat
+
 1. Test de installatie:
   - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
   - <http://localhost:8080/jmx-console>       log in met: admin/admin
@@ -69,6 +71,8 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
 
+1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":
+    `install_service.bat server`
 
 ##Installatie en configuratie WAD services en interface
 **TODO:** deze beschrijving compleet maken!!
