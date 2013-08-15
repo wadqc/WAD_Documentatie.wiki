@@ -24,7 +24,9 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 1. xampp security console:  <http://localhost/security/xamppsecurity.php>  
   Verander het mysql password voor gebruiker "root"
 
-1. xampp / php: uploaden van grote bestanden (analyse module executables) toestaan. Verander in c:\xampp\php\php.ini de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M".
+1. xampp / php: open de php configuratie file c:\xampp\php\php.ini in een teksteditor.
+  * Verander de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M" (toestaan van uploaden van grote bestanden, nodig voor het uploaden van analyse module executables) 
+  * activeer de optie extension=php_fileinfo.dll door het leesteken ; vooraan de regel te verwijderen.
 
 1. Installeer jdk-6u31-windows-i586.exe
 
