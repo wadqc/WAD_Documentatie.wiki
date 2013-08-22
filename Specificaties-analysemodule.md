@@ -1,5 +1,9 @@
 Wanneer een DICOM beeld/serie/studie aan de geconfigureerde selectieregels voldoet, roept de WAD_Processor een analyse module (executable) aan. De format van aanroep van de executable, de gegevens die de analyse module nodig heeft voor het uitvoeren van de analyse, en de terugkoppeling van de resultaten naar de WAD database worden op deze pagina gedefinieerd.
 
+## Uploaden van de analyse module
+Om een analyse module in de WAD software bekend te maken, moet deze via de WAD interface geüpload worden. Wanneer de analyse module executable uit slechts één enkele file bestaat (bijv. module.exe) dan kan deze direct geüpload worden. Bestaat de module executable uit meerdere files, dan moeten deze gebundeld worden in een zip file, welke na uploaden automatisch door de WAD interface wordt uitgepakt. Om dit proces goed te laten verlopen wordt een eis gesteld aan de naamgeving van de zip file, deze moet gelijk zijn aan de naam van de executable (inclusief extensie!) met toevoeging van .zip. Voorbeelden: module.exe.zip, module.jar.zip, module.py.zip. De zipfile mag submappen bevatten, echter de executable mag niet in een submap staan.
+Welke executable types worden ondersteund, is te zien in de broncode van de WAD-processor, en dit is eenvoudig uit te breiden.
+
 ## Aanroep van de analyse module
 De WAD_Processor start de module met als enige argument de filenaam van de XML input file. Dus bijvoorbeeld:
 `jouwAnalyseModuleNaam.exe C:\WAD-software\XML\analysemodule_input\20121113165017889.xml`
