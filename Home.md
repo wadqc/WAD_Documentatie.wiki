@@ -3,6 +3,7 @@
 ### Algemeen
 1. [Algemene beschrijving NVKF WAD QC software](https://github.com/jpakuijer/WAD_Documentatie/wiki/Algemene-beschrijving-NVKF-WAD-QC-software)
 1. [Installatie WAD software pakket](https://github.com/jpakuijer/WAD_Documentatie/wiki/Installatie-WAD-software-pakket)
+1. To do: gebruikershandleiding
 
 ### Voor ontwikkelaars van analyse modules
 1. [Specificaties analyse module](https://github.com/jpakuijer/WAD_Documentatie/wiki/Specificaties-analysemodule)
