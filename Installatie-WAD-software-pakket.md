@@ -91,6 +91,9 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 * **TODO:** beschrijving configuratie WAD
 
 ##Testen WAD services en interface
+* Typ op de adresbalk van je internet brouwser de naam van de server / PC in. Als dit je eigen PC is, kun je ook de naam localhost gebruiken.
+* Eerste login met gebruikersnaam "root" en wachtwoord "iqc_123". Dit is ook het standaard wachtwoord voor nieuwe gebruikers en bij een wachtwoord reset. Na de eerste login wordt de gebruiker om een nieuw wachtwoord gevraagd.
+
 **TODO:** testcase met beelden + selector + analysemodule beschrijven
 
 ##Installeren van de WAD services als Windows systeem service
