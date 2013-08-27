@@ -84,8 +84,8 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
    * xampp control panel > stop Apache   
    * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
     (of aanpassen in c:\xampp\apache\conf\httpd.conf)
-   * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "C:/WAD-software/WAD_Interface"`  
-      en `<Directory "c:/xampp/htdocs">` door `<Directory "C:/WAD-software/WAD_Interface">`
+   * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "C:/WAD-software/WAD_Interface/website"`  
+      en `<Directory "c:/xampp/htdocs">` door `<Directory "C:/WAD-software/WAD_Interface/website">`
    * Start de apache server opnieuw op
 
 * **TODO:** beschrijving configuratie WAD
