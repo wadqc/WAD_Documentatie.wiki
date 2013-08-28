@@ -89,6 +89,7 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
    * Start de apache server opnieuw op
 
 * **TODO:** beschrijving configuratie WAD
+   * Edit de WAD services configuratie file config.xml (in de directory WAD-software). Aanpassen van database toegang (mySQL usernaam en wachtwoord), en diverse file locaties.
 
 ##Testen WAD services en interface
 * Typ op de adresbalk van je internet brouwser de naam van de server / PC in. Als dit je eigen PC is, kun je ook de naam localhost gebruiken.
