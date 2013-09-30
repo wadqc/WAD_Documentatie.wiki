@@ -15,7 +15,6 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 1. download het installatiescript vanaf de Documentatie repository (via [git](https://github.com/jpakuijer/WAD_Documentatie) of als [zip](https://github.com/jpakuijer/WAD_Documentatie/archive/master.zip)).
 
 2. de uitgepakte/gekloonde folder bevat o.a. de volgende bestanden:
-
 "Installatie-script Linux/services/*"
 "Installatie-script Linux/source/WAD_Interface"
 "Installatie-script Linux/source/WAD_Services"
@@ -31,8 +30,8 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 5. Edit bovenaan het installatiescript de gewenste paden waar de WAD-Services, WAD-Interface en dcm4chee geinstalleerd moeten worden.
 
 6. Voer tenslotte vanuit de folder "Installatie-script Linux" het installatiescript uit als root of via "sudo" als gewone gebruiker:
-    # bash wad_installer_ubuntu.sh          of:
-    $ sudo bash wad_installer_ubuntu.sh
+    `# bash wad_installer_ubuntu.sh          of:
+    `$ sudo bash wad_installer_ubuntu.sh
 
 7. Het script vraagt om de gewenste JAVA versie, het mysql root password en biedt tevens aan om dcm4chee en de WAD-Services als een service te installeren.
 
