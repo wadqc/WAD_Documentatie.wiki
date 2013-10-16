@@ -22,7 +22,7 @@ Om de private repositories te benaderen (hier staan ook de wikis en issues):
 * Installeer "github for windows" (http://windows.github.com)
 * Start github en log in op je github account
   - Mocht het niet lukken om connectie te maken omdat een proxy benodigd is,
-    voeg deze dan als volgt toe aan "c:\documents and settings\username\.gitconfig"
+    voeg deze dan als volgt toe aan "c:\documents and settings\username\\.gitconfig"
     en probeer dan opnieuw in te loggen:  
     _[http]_  
     _proxy = http://myproxy.mycompany.nl:8080_  
