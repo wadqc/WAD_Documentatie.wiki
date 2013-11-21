@@ -51,8 +51,13 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
   - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
   - <http://localhost:8080/jmx-console>       log in met: admin/admin
 
-1. creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een
-  dicom-service op poort 11112 met AET=DCM4CHEE
+1. _optioneel:_ creeer evt extra Dicom-nodes binnen dcm4chee voor het ontvangen van data. Standaard draait er al een dicom-service op poort 11112 met AET=DCM4CHEE
+
+1. _optioneel:_ aanpassen max geheugen voor DCM4CHEE in run.bat:
+```
+rem JVM memory allocation pool parameters. Modify as appropriate.
+set JAVA_OPTS=%JAVA_OPTS% -Xms128m -Xmx512m -XX:MaxPermSize=128m
+```
 
 1. _optioneel:_  toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.
 
