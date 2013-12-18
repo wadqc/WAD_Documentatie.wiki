@@ -41,7 +41,8 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
     ("c:\Program Files\Java\jdk1.6.0_31" of "c:\Program Files (x86)\Java\jdk1.6.0_31")  
      XP/2000		: right-click "my computer" > properties > advanced > environment variables  
      Vista/win7	: right-click "my computer" > properties > advanced system settings > environment variables  
-    Vervolgens: System variables > New > JAVA_HOME + jdk-pad invullen
+    Vervolgens: System variables > New > JAVA_HOME + jdk-pad invullen.  
+    Om DCM4CHEE als _service_ te starten is verder nog nodig om %JAVA_HOME%\bin aan de systeem variabele PATH toe te voegen.
   - maak de dcm4chee en WAD databases aan: ga naar folder c:\WAD-software\WAD_Interface\create_databases en voer de beide cmd-files uit (pas evt de paden hierin aan).  
     Wanneer wordt geprompt voor een wachtwoord, gebruik dan het mysql root-wachtwoord.
 
