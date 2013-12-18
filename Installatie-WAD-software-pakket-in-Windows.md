@@ -79,7 +79,11 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
 
 1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":  
-    `install_service.bat server`
+    `install_service.bat server`  
+NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\log\server.log
+
+1. _Optioneel voor de service:_ Console logging uitzetten zie http://forums.dcm4che.org/jiveforums/thread.jspa?messageID=4787&#4787  
+
 
 ##Installatie en configuratie WAD services en interface
 **TODO:** deze beschrijving compleet maken!!
