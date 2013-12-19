@@ -80,7 +80,8 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 
 1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":  
     `install_service.bat server`  
-NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\log\server.log
+NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\log\server.log  
+NB: standaard account voor Windows services mag geen Matlab executables draaien, hiervoor moet een aparte account (bijv. lokaal account) worden gemaakt, en de service moet hiermee worden gestart (in de lijst met services: rechter muisknop --> properties, tab Log On).
 
 1. _Optioneel voor de service:_ Console logging uitzetten zie http://forums.dcm4che.org/jiveforums/thread.jspa?messageID=4787&#4787  
 
