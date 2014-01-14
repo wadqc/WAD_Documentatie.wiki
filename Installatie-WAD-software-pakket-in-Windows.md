@@ -60,10 +60,9 @@ rem JVM memory allocation pool parameters. Modify as appropriate.
 set JAVA_OPTS=%JAVA_OPTS% -Xms128m -Xmx512m -XX:MaxPermSize=128m
 ```
 
-1. _optioneel:_  toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.
-
+1. _optioneel:_ toevoegen van "series custom attributes" om selectie regels te kunnen maken op basis van vrij te kiezen DICOM tags, zie <http://www.dcm4che.org/jira/browse/DCMEE-438>. Standaard zijn aanwezig o.a. modality, body_part, laterality, series_desc, institution, station_name, department, perf_physician.  
 In de file conf/dcm4chee-attribute-filter.xml toevoegen:
-
+```
     <dcm4chee-attribute-filter>  
       [..]  
       <series>
@@ -74,6 +73,10 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
       </series>
       [..]
     </dcm4chee-attribute-filter>
+```
+
+1. _optioneel:_ verkorten tijdsinterval van binnenkomst laatste beeld van een serie totaan de uitgifte van SeriesStoredNotification.  
+    In de JMX Console http://localhost:8080/jmx-console ga naar service=StoreScp, pas hier de tijdsduur van CheckPendingSeriesStoredInterval en SeriesStoredNotificationDelay aan (default: 1 minuut)
 
 1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
