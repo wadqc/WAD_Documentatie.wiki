@@ -75,7 +75,7 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
     </dcm4chee-attribute-filter>
 ```
 
-1. _optioneel:_ verkorten tijdsinterval van binnenkomst laatste beeld van een serie totaan de uitgifte van SeriesStoredNotification.  
+1. _optioneel:_ verkorten tijdsinterval van binnenkomst laatste beeld van een serie totaan de uitgifte van SeriesStoredNotification. Hierdoor wordt sneller gestart met de analyse.  
     In de JMX Console http://localhost:8080/jmx-console ga naar service=StoreScp, pas hier de tijdsduur van CheckPendingSeriesStoredInterval en SeriesStoredNotificationDelay aan (default: 1 minuut)
 
 1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
