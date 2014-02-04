@@ -3,9 +3,9 @@ WAD-Services:
 - WAD-Collector
 - WAD-Selector
 - WAD-Processor
-WAD-Interface:   
-- website
-- database
+- WAD-Interface:   
+  - website
+  - database
 
 Om de afhankelijkheden tussen de verschillende onderdelen te verduidelijken en het updaten/upgraden te vereenvoudigen is er gekozen voor versienummering X.Y.Z waarbij:
 
