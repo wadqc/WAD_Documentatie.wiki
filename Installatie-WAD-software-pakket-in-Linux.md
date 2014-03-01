@@ -34,9 +34,7 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
      of:   
     "sudo bash wad_installer_ubuntu.sh"
 
-1. Het script vraagt om de gewenste JAVA versie, het mysql root password en biedt tevens aan om dcm4chee en de WAD-Services als een upstart-service te installeren.
-
-1. FIXME: extension=php_fileinfo.so in php.ini? Moet deze module nog worden geïnstalleerd?
+1. Het script vraagt om de gewenste JAVA versie, het mysql root password en biedt tevens aan om dcm4chee en de WAD-Services als een service te installeren. Mochten er fouten optreden, dan kan het installatiescript zonder problemen nogmaals worden uitgevoerd.
 
 1. Na een succesvolle installatie kun je de installatie testen in je browser:
   - <http://localhost:8080/dcm4chee-web3>     log in met: admin/admin
