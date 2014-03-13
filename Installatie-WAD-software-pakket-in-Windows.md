@@ -10,9 +10,7 @@ Het WAD software pakket maakt gebruik van enkele open source software pakketten:
 ##Stappenplan
 Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 
-1. Maak de folder c:\WAD-software aan en kopieer de mappen WAD_Interface en WAD_Service hier naartoe.  
-   * WAD_Interface bevat de website en de database create-scripts
-   * WAD_Service bevat de benodigde java applicaties
+1. Maak de folder c:\WAD-software aan.
 
 1. Installeer [xampp](http://www.apachefriends.org/en/xampp-windows.html#641) (versie >=1.8.0) in c:\xampp  
    Installeer apache en mysql als service, of zorg dat deze draaien voordat dcm4chee wordt gestart (vanuit de xampp control panel)  
@@ -76,7 +74,7 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 ```
 
 1. _optioneel:_ verkorten tijdsinterval van binnenkomst laatste beeld van een serie totaan de uitgifte van SeriesStoredNotification. Hierdoor wordt sneller gestart met de analyse.  
-    In de JMX Console http://localhost:8080/jmx-console ga naar service=StoreScp, pas hier de tijdsduur van CheckPendingSeriesStoredInterval en SeriesStoredNotificationDelay aan (default: 1 minuut)
+    In de JMX Console http://localhost:8080/jmx-console ga naar service=StoreScp, pas hier de tijdsduur van CheckPendingSeriesStoredInterval en SeriesStoredNotificationDelay aan (default: 1 minuut). Als de tijdsduur te kort is dan zal de analyse op slechts een deel van de studie uitgevoerd worden.
 
 1. Test het sturen van dicom-data naar dcm4chee (bijv dmv dcmtk binaries):  
     `storescu -v -aet CALLINGNODE -aec DCM4CHEE localhost 11112 *.dcm`
@@ -84,17 +82,18 @@ In de file conf/dcm4chee-attribute-filter.xml toevoegen:
 1. Als dcm4chee naar behoren werkt, kan deze als service worden geinstalleerd door het volgende commando uit te voeren in de folder "dcm4chee-2.17.1-mysql\bin":  
     `install_service.bat server`  
 NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\log\server.log  
-NB: standaard account voor Windows services mag geen Matlab executables draaien, hiervoor moet een aparte account (bijv. lokaal account) worden gemaakt, en de service moet hiermee worden gestart (in de lijst met services: rechter muisknop --> properties, tab Log On).
 
 1. _Optioneel voor de service:_ Console logging uitzetten zie http://forums.dcm4che.org/jiveforums/thread.jspa?messageID=4787&#4787  
 
 
 ##Installatie en configuratie WAD services en interface
-**TODO:** deze beschrijving compleet maken!!
-* Download de WAD software (nog te bepalen locatie)
-* Pak de zip file uit in C:\
-* _Methode 1 (aanbevolen voor gebruikers)_ : Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs  
-   _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
+* Download de WAD-QC software. Releases staan op https://github.com/jpakuijer/WAD_Documentatie/releases.
+* Verplaats de zip file naar C:\WAD-software
+* Pak de zip file uit in C:\WAD-software. Als het goed is heb je nu in C:\WAD-software de mappen WAD_Collector, WAD_Selector, WAD_Processor en WAD_Interface gekregen, en de WAD configuratie file config.xml
+* _Methode 1 (aanbevolen voor gebruikers)_ :
+   * Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs
+   * Open de C:\WAD-software\config.xml en pas het veld bij <uploads> aan naar c:\xampp\htdocs
+  _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
    * xampp control panel > stop Apache   
    * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
     (of aanpassen in c:\xampp\apache\conf\httpd.conf)
@@ -102,17 +101,31 @@ NB: standaard account voor Windows services mag geen Matlab executables draaien,
       en `<Directory "c:/xampp/htdocs">` door `<Directory "C:/WAD-software/WAD_Interface/website">`
    * Start de apache server opnieuw op
 
-* **TODO:** beschrijving configuratie WAD
-   * Edit de WAD services configuratie file config.xml (in de directory WAD-software). Aanpassen van database toegang (mySQL usernaam en wachtwoord), en diverse file locaties.
+* Configuratie WAD
+   * Open de WAD configuratie file C:\WAD-software\config.xml in een teksteditor (notepad). Zo nodig kunnen een aantal zaken aangepast worden, zoals database toegang (mySQL usernaam en wachtwoord), diverse file locaties zoals DCM4CHEE default database locatie, interval tussen acties van de Services en maximum aantal analyse modules dat gelijktijdig mag lopen.
 
-##Testen WAD services en interface
-* Typ op de adresbalk van je internet brouwser de naam van de server / PC in. Als dit je eigen PC is, kun je ook de naam localhost gebruiken.
+##Testen WAD interface
+* De MySQL service moet gestart zijn voor deze test.
+* Typ op de adresbalk van je internet brouwser de naam van de server / PC in. Als dit je eigen PC is, kun je ook de naam "localhost" gebruiken.
 * Eerste login met gebruikersnaam "root" en wachtwoord "iqc_123". Dit is ook het standaard wachtwoord voor nieuwe gebruikers en bij een wachtwoord reset. Na de eerste login wordt de gebruiker om een nieuw wachtwoord gevraagd.
+* Na inloggen kun je rondklikken op de diverse pagina's.
+
+##Testen WAD services
+* Open een terminal (start --> uitvoeren: cmd) en navigeer naar een WAD service dist map, bijv. "cd C:\WAD-software\WAD_Collector\dist"
+* Start de collector dmv "java -jar WAD_Collector.jar". Als het goed is krijg je nu met een tijdsinterval zoals ingesteld in de config.xml een melding van activiteit.
+* Test hierna ook de Selector en de Processor.
 
 **TODO:** testcase met beelden + selector + analysemodule beschrijven
 
 ##Installeren van de WAD services als Windows systeem service
-**TODO:** beschrijving services install scripts
+Voor de installatie van de WAD services als Windows systeem service zijn scripts gemaakt, deze werken met de generieke Windows service "srvany". De scripts staan in WAD_InstallServicesCSP\installScripts.
+* Controleer of de file locaties in de registry key files overeenkomen met uw installatie!! Open hiervoor de WAD_xxx_params.reg files in een tekst editor (notepad) dmv rechtermuisknop --> bewerken. Let op: .reg files *niet* dubbelklikken om te openen.
+* Start vervolgens WAD_InstallServicesCSP.bat
+* Controleer of de services gestart kunnen worden. Per service zijn er twee processen in de proceslijst terug te vinden, te weten "srvany" en "java".
+* Standaard account voor Windows services mag geen Matlab executables draaien (lees: analyse modules in Matlab gebouwd). Hiervoor moet een aparte account (bijv. lokaal account) worden gemaakt, en de service moet hiermee worden gestart (in de lijst met services (instellingen --> configuratie --> systeembeheer --> services): zoek de WAD_xxx services, rechter muisknop --> properties, tab Log On).
+* De console logging kan beter uitgezet worden voor systeem services. Wijzig hiervoor de logging configuratie file van elke WAD-service (dist/config/log4j.properties) als volgt:
+  De regel:       `log4j.rootLogger=DEBUG, A1`  
+  veranderen in:  `log4j.rootLogger=DEBUG`  
 
 ##Development WAD software
 
