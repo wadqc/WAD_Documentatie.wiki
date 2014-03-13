@@ -12,6 +12,10 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 
 1. Maak de folder c:\WAD-software aan.
 
+1. * Download de WAD-QC software. Releases staan op https://github.com/jpakuijer/WAD_Documentatie/releases.
+* Verplaats de zip file naar C:\WAD-software
+* Pak de zip file uit in C:\WAD-software. Als het goed is heb je nu in C:\WAD-software de mappen WAD_Collector, WAD_Selector, WAD_Processor en WAD_Interface gekregen, en de WAD configuratie file config.xml
+
 1. Installeer [xampp](http://www.apachefriends.org/en/xampp-windows.html#641) (versie >=1.8.0) in c:\xampp  
    Installeer apache en mysql als service, of zorg dat deze draaien voordat dcm4chee wordt gestart (vanuit de xampp control panel)  
   N.B. apache geeft mogelijk problemen mits de volgende applicaties zijn geinstalleerd:
@@ -87,9 +91,7 @@ NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\lo
 
 
 ##Installatie en configuratie WAD services en interface
-* Download de WAD-QC software. Releases staan op https://github.com/jpakuijer/WAD_Documentatie/releases.
-* Verplaats de zip file naar C:\WAD-software
-* Pak de zip file uit in C:\WAD-software. Als het goed is heb je nu in C:\WAD-software de mappen WAD_Collector, WAD_Selector, WAD_Processor en WAD_Interface gekregen, en de WAD configuratie file config.xml
+Koppel de WAD interface aan de Apache webserver.
 * _Methode 1 (aanbevolen voor gebruikers)_ :
    * Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs
    * Open de C:\WAD-software\config.xml en pas het veld bij <uploads> aan naar c:\xampp\htdocs
