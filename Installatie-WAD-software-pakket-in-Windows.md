@@ -31,7 +31,7 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
   * Verander de regel "upload_max_filesize = 2M" in "upload_max_filesize = 200M" en "post_max_size = 8M" in "post_max_size = 200M" (toestaan van uploaden van grote bestanden, nodig voor het uploaden van analyse module executables) 
   * activeer de optie extension=php_fileinfo.dll door het leesteken ; vooraan de regel te verwijderen.
 
-1. Installeer jdk-6u31-windows-i586.exe
+1. Installeer jdk-6u31-windows-i586.exe (<http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-javase6-419409.html#jdk-6u31-oth-JPR>)
 
 1. Installeer dcm4chee versie 2.17.1-mysql  (<http://www.dcm4che.org/confluence/display/ee2/Installation>)
   - extraheer dcm4chee-2.17.1-mysql.zip naar de folder c:\WAD-software\dcm4chee-2.17.1-mysql
