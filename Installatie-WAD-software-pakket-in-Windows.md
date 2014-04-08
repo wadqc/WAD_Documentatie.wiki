@@ -12,7 +12,7 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 
 1. Maak de folder c:\WAD-software aan.
 
-1. * Download de WAD-QC software. Releases staan op https://github.com/wadqc/WAD_Documentatie/releases.
+1. Download de WAD-QC software. Releases staan op https://github.com/wadqc/WAD_Documentatie/releases.
 * Verplaats de zip file naar C:\WAD-software
 * Pak de zip file uit in C:\WAD-software. Als het goed is heb je nu in C:\WAD-software de mappen WAD_Collector, WAD_Selector, WAD_Processor en WAD_Interface gekregen, en de WAD configuratie file config.xml
 
