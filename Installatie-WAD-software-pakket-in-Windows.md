@@ -33,7 +33,7 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 
 1. Installeer jdk-6u31-windows-i586.exe (<http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-javase6-419409.html#jdk-6u31-oth-JPR>)
 
-1. Installeer dcm4chee versie 2.17.1-mysql  (<http://www.dcm4che.org/confluence/display/ee2/Installation>)
+1. Installeer dcm4chee versie 2.17.1-mysql. Voor complete instructies en downloads zie <http://www.dcm4che.org/confluence/display/ee2/Installation>. Kort samengevat:
   - extraheer dcm4chee-2.17.1-mysql.zip naar de folder c:\WAD-software\dcm4chee-2.17.1-mysql
   - extraheer jboss-4.2.3.GA-jdk6.zip naar de folder c:\WAD-software\jboss-4.2.3.GA
   - _optioneel:_ extraheer dcm4chee-arr-3.0.11-mysql.zip naar de folder c:\WAD-software\dcm4chee-arr-3.0.11-mysql
