@@ -95,14 +95,14 @@ NB: log file DCM4CHEE in C:\WAD-software\dcm4chee-2.17.1-mysql\server\default\lo
 Koppel de WAD interface aan de Apache webserver.
 * _Methode 1 (aanbevolen voor gebruikers)_ :
    * Kopieer de inhoud van c:\WAD-software\WAD_Interface\website naar c:\xampp\htdocs
-   * Open de C:\WAD-software\config.xml en pas het veld bij <uploads> aan naar c:\xampp\htdocs
-  _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
+   * Open de C:\WAD-software\config.xml en pas het veld bij <uploads> aan naar c:\xampp\htdocs  
+* _Methode 2 (aanbevolen voor ontwikkelaars)_ : Pas de website-lokatie als volgt aan in de apache-configuratie:   
    * xampp control panel > stop Apache   
    * xampp control panel > "config" button achter Apache > Apache (httpd.conf) 
     (of aanpassen in c:\xampp\apache\conf\httpd.conf)
    * Vervang `DocumentRoot "C:/xampp/htdocs"` door `DocumentRoot "C:/WAD-software/WAD_Interface/website"`  
       en `<Directory "c:/xampp/htdocs">` door `<Directory "C:/WAD-software/WAD_Interface/website">`
-   * Start de apache server opnieuw op
+   * Start de Apache service opnieuw op
 
 * Configuratie WAD
    * Open de WAD configuratie file C:\WAD-software\config.xml in een teksteditor (notepad). Zo nodig kunnen een aantal zaken aangepast worden, zoals database toegang (mySQL usernaam en wachtwoord), diverse file locaties zoals DCM4CHEE default database locatie, interval tussen acties van de Services en maximum aantal analyse modules dat gelijktijdig mag lopen.
