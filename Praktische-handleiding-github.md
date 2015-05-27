@@ -58,7 +58,7 @@ N.B. wacht niet te lang met committen van wijzigingen; dan is het mergen van je 
 moet uitvoeren tussen de gewijzigde code op github en je lokale code.
 
 ## Pull request
-Als de remote branch op github gereed is en klaar voor publicatie kan via de github website een "pull request" worden aangemaakt. Hierdoor krijgt de beheerder het verzoek om de branch te testen en indien akkoord bevonden, te mergen in de master branch.
+Als de remote branch op github gereed is en klaar voor publicatie kan via de github website een "pull request" worden aangemaakt. Hierdoor krijgt de beheerder het verzoek om de branch te testen en indien akkoord bevonden, te mergen in de master-branch.
 
 ## Mergen
 Als er een nieuwere versie op github staat dan de versie die je hebt uitgechecked en waarop je je wijzigingen hebt gebaseerd, zijn er een aantal opties:  
@@ -111,6 +111,14 @@ Ga tijdelijk terug naar een oudere versie (bijv de initiele commit):
 Ga daarna weer terug naar de meest actuele versie met:  
     `git checkout master`
 
+Maak nieuwe branch "testbranch" aan:  
+    `git checkout -b testbranch origin`
+
+Push wijzigingen van testbranch (moet op dit moment uitgechecked zijn) naar github:  
+    `git push origin testbranch`
+
+Checkout bestaande branch "testbranch":  
+     `git checkout testbranch`
 
 ## github applicatie tips & tricks
 Als je een (lokale) commit wilt annuleren voordat je 'm hebt gesynchroniseerd,
