@@ -1,18 +1,19 @@
 ## Algemeen
 Git is een versiebeheer tool waarmee lokaal een repository (verborgen .git folder)
 wordt aangemaakt in een projectfolder. In deze repository worden incrementeel de
-wijzigingen bijgehouden in de projectfolder door tussentijds een "commit" uit te
+wijzigingen bijgehouden in de lokale projectfolder door tussentijds een "commit" uit te
 voeren. Tenslotte kan deze lokale repository worden gesynchroniseerd met een
 remote repository (zoals bijv github).
 Zie http://git-scm.com/book/en/Getting-Started voor meer informatie.
 
-Op github.com hebben we een aantal WAD repositories staan [dd 21-11-2012]:  
-* https://github.com/jpakuijer/WAD_Interface     (private)
-* https://github.com/jpakuijer/WAD_Services      (private)
-* https://github.com/jpakuijer/WAD_Documentatie  (public)
+Op github.com hebben we een aantal WAD repositories staan [dd 27-05-2015]:  
+* https://github.com/jpakuijer/WAD_Interface
+* https://github.com/jpakuijer/WAD_Services
+* https://github.com/jpakuijer/WAD_Documentatie
+* https://github.com/wadqc/WAD_AnalysisJava
+* https://github.com/wadqc/WAD_AnalysisMatlab
 
-De public repository is te benaderen zonder github account.
-Om de private repositories te benaderen (hier staan ook de wikis en issues):  
+Deze public repositories zijn benaderbaar zonder github account. Om bij te dragen is echter een account nodig:  
  - maak een gratis github account aan (https://github.com/signup/free)  
  - regel toegang tot de WAD repositories via Joost Kuijer
  - de repositories kunnen via de webinterface en via een git applicatie worden benaderd. Een voorbeeld van zo'n applicatie is [git](http://git-scm.com) of [github for windows](http://windows.github.com) (uitleg volgt hieronder).
@@ -41,18 +42,23 @@ Voordat je begint te werken aan een project, vergeet dan niet eerst via de githu
 applicatie een sync uit te voeren om de remote/local repositories gelijk te trekken!
 Het is aan te raden om direct vanuit deze projectfolders te gaan werken.  
 Alternatief: in eigen development omgeving werken en nieuwe versies naar de
-projectfolders kopieren.
+projectfolders kopieren.  
+Git kan gebruik maken van meerdere branches. De "master" branch bevat de stabiele en geteste code. Bij het uploaden van wijzigingen wordt het afgeraden om direct naar deze master-branch te pushen. In plaats daarvan moet eerst lokaal een eigen branch worden aangemaakt, die vervolgens naar github kan worden gepushed.  
+Aanmaken/uitchecken van een branch:  
+  - klik 2e icoontje rechtsboven in github for windows
+  - selecteer een bestaande branch of typ een nieuwe branchnaam in.
 
 Zodra je wijzigingen hebt gemaakt, start je de github applicatie en ga je
 naar de lokale repository > rechtermuis > open.
 Vervolgens een titel en omschrijving toevoegen van de wijzigingen en
 daarna "commit" (is nog steeds lokaal).
-Klik vervolgens op "sync" om deze te syncen met github.
+Klik vervolgens op "sync" of "publish" om deze te syncen met github.
 
-N.B. wacht niet te lang met committen van wijzigingen; dan kan het gebeuren dat
-iemand in de tussentijd al een commit heeft gedaan, waardoor je eerst een merge
+N.B. wacht niet te lang met committen van wijzigingen; dan is het mergen van je branch met de master-branch voor de beheerder eenvoudiger. eerst een merge
 moet uitvoeren tussen de gewijzigde code op github en je lokale code.
 
+## Pull request
+Als de remote branch op github gereed is en klaar voor publicatie kan via de github website een "pull request" worden aangemaakt. Hierdoor krijgt de beheerder het verzoek om de branch te testen en indien akkoord bevonden, te mergen in de master branch.
 
 ## Mergen
 Als er een nieuwere versie op github staat dan de versie die je hebt uitgechecked en waarop je je wijzigingen hebt gebaseerd, zijn er een aantal opties:  
