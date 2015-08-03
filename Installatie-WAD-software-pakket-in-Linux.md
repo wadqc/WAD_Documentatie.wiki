@@ -18,9 +18,9 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 "Installatie-script Linux/services/*"   
 "Installatie-script Linux/source/WAD_Interface"   
 "Installatie-script Linux/source/WAD_Services"   
-"Installatie-script Linux/source/dcm4chee-2.17.1-mysql.zip"   
-"Installatie-script Linux/source/dcm4chee-arr-3.0.11-mysql.zip"   
-"Installatie-script Linux/source/jboss-4.2.3.GA-jdk6.zip"   
+"Installatie-script Linux/source/[dcm4chee-2.17.1-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download)"   
+"Installatie-script Linux/source/[dcm4chee-arr-3.0.11-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee-arr/3.0.11/dcm4chee-arr-3.0.11-mysql.zip/download)"   
+"Installatie-script Linux/source/[jboss-4.2.3.GA-jdk6.zip](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA-jdk6.zip/download)"   
 "Installatie-script Linux/wad_installer_ubuntu.sh"
 
 1. De zip-files zijn placeholders (0 bytes groot) en moeten worden vervangen door de gelijknamige bestanden in de distributie-folder.
