@@ -24,9 +24,9 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 "Installatie-script Linux/wad_installer_ubuntu.sh"
 
 1. De zip-files zijn placeholders (0 bytes groot) en moeten worden vervangen door de gelijknamige bestanden die hier kunnen worden gedownload:   
-[dcm4chee-2.17.1-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download)   
-[dcm4chee-arr-3.0.11-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee-arr/3.0.11/dcm4chee-arr-3.0.11-mysql.zip/download)   
-[jboss-4.2.3.GA-jdk6.zip](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA-jdk6.zip/download)   
+  * [dcm4chee-2.17.1-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download)   
+  * [dcm4chee-arr-3.0.11-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee-arr/3.0.11/dcm4chee-arr-3.0.11-mysql.zip/download)   
+  * [jboss-4.2.3.GA-jdk6.zip](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA-jdk6.zip/download)   
 
 1. Download de laatste release van WAD_Interface vanaf github: [WAD_Interface](https://github.com/wadqc/WAD_Interface/releases/tag/v1.0.0)   
 Pak deze uit en kopieer de inhoud van de WAD_Interface folder naar "Installatie-script Linux/source/WAD_Interface".
