@@ -18,14 +18,21 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
 "Installatie-script Linux/services/*"   
 "Installatie-script Linux/source/WAD_Interface"   
 "Installatie-script Linux/source/WAD_Services"   
-"Installatie-script Linux/source/[dcm4chee-2.17.1-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download)"   
-"Installatie-script Linux/source/[dcm4chee-arr-3.0.11-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee-arr/3.0.11/dcm4chee-arr-3.0.11-mysql.zip/download)"   
-"Installatie-script Linux/source/[jboss-4.2.3.GA-jdk6.zip](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA-jdk6.zip/download)"   
+"Installatie-script Linux/source/dcm4chee-2.17.1-mysql.zip"   
+"Installatie-script Linux/source/dcm4chee-arr-3.0.11-mysql.zip"   
+"Installatie-script Linux/source/jboss-4.2.3.GA-jdk6.zip"   
 "Installatie-script Linux/wad_installer_ubuntu.sh"
 
-1. De zip-files zijn placeholders (0 bytes groot) en moeten worden vervangen door de gelijknamige bestanden in de distributie-folder.
+1. De zip-files zijn placeholders (0 bytes groot) en moeten worden vervangen door de gelijknamige bestanden die hier kunnen worden gedownload:   
+[dcm4chee-2.17.1-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download)   
+[dcm4chee-arr-3.0.11-mysql.zip](http://sourceforge.net/projects/dcm4che/files/dcm4chee-arr/3.0.11/dcm4chee-arr-3.0.11-mysql.zip/download)   
+[jboss-4.2.3.GA-jdk6.zip](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA-jdk6.zip/download)   
 
-1. Kopieer tevens de inhoud van de mappen WAD_Interface en WAD_Services vanaf de distributie-folder.
+1. Download de laatste release van WAD_Interface vanaf github: [WAD_Interface](https://github.com/wadqc/WAD_Interface/releases/tag/v1.0.0)   
+Pak deze uit en kopieer de inhoud van de WAD_Interface folder naar "Installatie-script Linux/source/WAD_Interface".
+
+1. Download de laatste release van WAD_Services vanaf github: [WAD_Services](https://github.com/wadqc/WAD_Services/releases/tag/v1.0.0)   
+Pak deze uit en kopieer de inhoud naar "Installatie-script Linux/source/WAD_Services".
 
 1. Edit bovenaan het installatiescript (wad_installer_ubuntu.sh) de gewenste paden waar de WAD-Services, WAD-Interface en dcm4chee geïnstalleerd moeten worden.
 
