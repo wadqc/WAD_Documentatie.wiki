@@ -38,7 +38,7 @@ Hieronder volgt een stappenplan voor de installatie van bovenstaande software.
   - extraheer jboss-4.2.3.GA-jdk6.zip naar de folder c:\WAD-software\jboss-4.2.3.GA
   - _optioneel:_ extraheer dcm4chee-arr-3.0.11-mysql.zip naar de folder c:\WAD-software\dcm4chee-arr-3.0.11-mysql
   - ga naar c:\WAD-software\dcm4chee-2.17.1-mysql\bin en voer uit:  
-       install_jboss.bat c:\WAD-software\jboss-4.2.3.GA
+       install_jboss.bat c:\WAD-software\jboss-4.2.3.GA   
        _optioneel:_ install_arr.bat c:\WAD-software\dcm4chee-arr-3.0.11-mysql
   - zorg ervoor dat omgevingsvariabele JAVA_HOME wijst naar je jdk-installatie  
     ("c:\Program Files\Java\jdk1.6.0_31" of "c:\Program Files (x86)\Java\jdk1.6.0_31")  
