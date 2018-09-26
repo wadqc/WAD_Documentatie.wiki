@@ -1,5 +1,7 @@
 **WAD/Software Documentatie**
 
+Opmerking: zie [WAD2](https://bitbucket.org/MedPhysNL/wadqc) voor een compleet nieuwe implementatie van de WAD-QC software. Deze (WAD1) versie zal niet (of zeer beperkt) worden bijgehouden.
+
 ### Algemeen
 1. [Algemene beschrijving NVKF WAD QC software](wiki/Algemene-beschrijving-NVKF-WAD-QC-software)
 1. [Uitleg versienummering WAD software](wiki/Uitleg-versienummering-WAD-software)
